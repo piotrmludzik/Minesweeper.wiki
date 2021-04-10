@@ -1,0 +1,1 @@
+Minesweeper Wiki: [Home](Home) | [Exercise](Exercise)
