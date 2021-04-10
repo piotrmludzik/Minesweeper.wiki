@@ -2,6 +2,7 @@
 
 Welcome to the Minesweeper wiki!
 
+
 ## Table of Contents
 
 1. [Home](Home) - home page
